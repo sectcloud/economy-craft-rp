@@ -1,0 +1,29 @@
+{
+	"scec.money":"Деньги",
+	"scec.moneyformat":"%s коинов",
+	"item.scec.cash_1":"1 коин",
+	"item.scec.cash_10":"10 коинов",
+	"item.scec.cash_50":"50 коинов",
+	"item.scec.cash_100":"100 коинов",
+	"item.scec.cash_200":"200 коинов",
+	"item.scec.cash_500":"500 коинов",
+	"item.scec.cash_1000":"1000 коинов",
+	"item.scec.cash_5000":"5000 коинов",
+
+	"chat.scec.prompt.enterplayerid":"Нажмите, чтобы ввести %s игрока.",
+	"chat.scec.prompt.enteramount":"Нажмите, чтобы ввести сумму для отправки.",
+	
+	"chat.scec.info.presstabtoseeids":"Нажмите %s, чтобы посмотреть ID игроков.",
+	"chat.scec.info.print_cash":"У вас %s в инвентаре и %s на счёте.",
+
+	"chat.scec.success.yousentmoney":"Вы успешно отправили %s игроку %s!",
+	"chat.scec.success.youreceivedmoney":"Вы получили %s от игрока %s!",
+	"chat.scec.success.deposit":"Вы успешно перевели %s на ваш счёт!",
+	"chat.scec.success.withdraw":"Вы успешно сняли %s с вашего счёта!",
+
+	"chat.scec.error.invalidplayerid":"Недействительный ID игрока.",
+	"chat.scec.error.player_offline":"Игрок не в сети.",
+	"chat.scec.error.notenoughmoney":"У вас недостаточно средств для этой операции.",
+	"chat.scec.error.cantpayyourself":"Вы не можете отправить деньги самому себе.",
+	"chat.scec.error.timeout":"Время ожидания истекло. Транзакция отменена. Пожалуйста, попробуйте снова."
+}

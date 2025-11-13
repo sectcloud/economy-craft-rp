@@ -1,0 +1,29 @@
+{
+	"scec.money":"Money",
+	"scec.moneyformat":"%s Coins",
+	"item.scec.cash_1":"1 Coin",
+	"item.scec.cash_10":"10 Coins",
+	"item.scec.cash_50":"50 Coins",
+	"item.scec.cash_100":"100 Coins",
+	"item.scec.cash_200":"200 Coins",
+	"item.scec.cash_500":"500 Coins",
+	"item.scec.cash_1000":"1000 Coins",
+	"item.scec.cash_5000":"5000 Coins",
+
+	"chat.scec.prompt.enterplayerid":"Press to enter player %s ID.",
+	"chat.scec.prompt.enteramount":"Press to enter the amount to send.",
+	
+	"chat.scec.info.presstabtoseeids":"Press %s to see player IDs.",
+	"chat.scec.info.print_cash":"You have %s in your inventory and %s in your account.",
+
+	"chat.scec.success.yousentmoney":"You have successfully sent %s to player %s!",
+	"chat.scec.success.youreceivedmoney":"You have received %s from player %s!",
+	"chat.scec.success.deposit":"You have successfully deposited %s into your account!",
+	"chat.scec.success.withdraw":"You have successfully withdrawn %s from your account!",
+
+	"chat.scec.error.invalidplayerid":"Invalid player ID.",
+	"chat.scec.error.player_offline":"Player is offline.",
+	"chat.scec.error.notenoughmoney":"You do not have enough funds for this operation.",
+	"chat.scec.error.cantpayyourself":"You cannot send money to yourself.",
+	"chat.scec.error.timeout":"Time out. Transaction cancelled. Please try again."
+}
